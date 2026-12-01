@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "revision": 175,
+  "revision": 176,
   "settings": {
     "automation_enabled": true,
     "dry_run": false,
@@ -5215,9 +5215,10 @@
       "collection": "latin_sayings",
       "post_text": "Ab uno disce omnes.\n\nFrom one, learn about them all.\n\n— Virgil, Aeneid 2.65\n\n(Automated post; reviewed before scheduling.)",
       "scheduled_for": "2026-12-01T00:47:00+00:00",
-      "status": "queued",
+      "status": "publishing",
       "created_at": "2026-11-16T21:12:34.388898+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "claimed_at": "2026-12-01T00:47:41.484880+00:00"
     },
     {
       "id": "ce0aad70-01e2-4723-be4b-7d410d7aa7d6",
@@ -9206,6 +9207,14 @@
       "message": "Post published.",
       "details": {
         "queue_id": "a11aad08-bc4f-4ed6-b021-537d87488adc"
+      }
+    },
+    {
+      "at": "2026-12-01T00:47:41.484976+00:00",
+      "level": "info",
+      "message": "Claimed a scheduled post.",
+      "details": {
+        "queue_id": "bc9d163c-8c42-4a34-8e7c-d3c97b0c1d32"
       }
     }
   ],
