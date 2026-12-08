@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "revision": 188,
+  "revision": 189,
   "settings": {
     "automation_enabled": true,
     "dry_run": false,
@@ -5473,10 +5473,12 @@
       "collection": "latin_sayings",
       "post_text": "Mens agitat molem.\n\nMind moves matter.\n\n— Virgil, Aeneid 6.727\n\n(Automated post; reviewed before scheduling.)",
       "scheduled_for": "2026-12-08T21:37:00+00:00",
-      "status": "publishing",
+      "status": "posted",
       "created_at": "2026-11-24T22:06:47.361458+00:00",
       "attempts": 1,
-      "claimed_at": "2026-12-08T21:37:42.499143+00:00"
+      "claimed_at": "2026-12-08T21:37:42.499143+00:00",
+      "posted_at": "2026-12-08T21:37:45.250299+00:00",
+      "linkedin_post_id": "urn:li:share:7536182253467410432"
     },
     {
       "id": "73acb892-9112-4e0e-8e2e-8d3122593cee",
@@ -5636,6 +5638,46 @@
       "scheduled_for": "2026-12-21T20:51:00+00:00",
       "status": "queued",
       "created_at": "2026-12-08T00:49:06.789297+00:00",
+      "attempts": 0
+    },
+    {
+      "id": "7a7fd9fe-04ef-4db3-a5de-2e1d7ebda722",
+      "saying_id": "history-rosetta-stone",
+      "saying_snapshot": {
+        "id": "history-rosetta-stone",
+        "approved": true,
+        "collection": "history_facts",
+        "lead": "The Rosetta Stone carries one decree in three writing systems.",
+        "body": "Its Greek, Demotic, and hieroglyphic texts became central to deciphering Egyptian hieroglyphs.",
+        "latin": "",
+        "translation": "",
+        "attribution": "The British Museum, The Rosetta Stone",
+        "source_title": "The Rosetta Stone",
+        "source_url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+        "source_type": "authoritative reference",
+        "tags": "writing and language",
+        "verified_at": "",
+        "latin_kind": "",
+        "primary_theme": "writing and language",
+        "source_language": "English",
+        "source_period": "196 BCE",
+        "source_confidence": "starter record; verify source",
+        "source_text": "",
+        "origin": "bundled starter library",
+        "verification_status": "review source before approval",
+        "note": "Verify the wording and linked source before approval.",
+        "ai_review": {},
+        "review_status": "unreviewed",
+        "reviewed_at": "",
+        "review_model": "",
+        "duplicate_warning": "",
+        "policy_warning": ""
+      },
+      "collection": "history_facts",
+      "post_text": "History note: The Rosetta Stone carries one decree in three writing systems.\n\nIts Greek, Demotic, and hieroglyphic texts became central to deciphering Egyptian hieroglyphs.\n\nSource: The British Museum, The Rosetta Stone\n\n(Automated post; reviewed before scheduling.)",
+      "scheduled_for": "2026-12-22T22:35:00+00:00",
+      "status": "queued",
+      "created_at": "2026-12-08T21:37:45.250401+00:00",
       "attempts": 0
     }
   ],
@@ -8424,6 +8466,49 @@
       "claimed_at": "2026-12-08T00:49:03.614832+00:00",
       "posted_at": "2026-12-08T00:49:06.789201+00:00",
       "linkedin_post_id": "urn:li:share:7535868022045962241"
+    },
+    {
+      "id": "c9741de3-79bb-440e-8519-6e6feacf4f23",
+      "saying_id": "virgil-aeneid-6-727",
+      "saying_snapshot": {
+        "id": "virgil-aeneid-6-727",
+        "approved": true,
+        "collection": "latin_sayings",
+        "lead": "",
+        "body": "",
+        "latin": "Mens agitat molem.",
+        "translation": "Mind moves matter.",
+        "attribution": "Virgil, Aeneid 6.727",
+        "source_title": "Virgil, Aeneid 6.727",
+        "source_url": "",
+        "source_type": "primary text",
+        "tags": "",
+        "verified_at": "",
+        "latin_kind": "original Latin",
+        "primary_theme": "",
+        "source_language": "Latin",
+        "source_period": "antiquity",
+        "source_confidence": "curated; verify edition",
+        "source_text": "",
+        "origin": "bundled curated library",
+        "verification_status": "review source before approval",
+        "note": "",
+        "ai_review": {},
+        "review_status": "unreviewed",
+        "reviewed_at": "",
+        "review_model": "",
+        "duplicate_warning": "",
+        "policy_warning": ""
+      },
+      "collection": "latin_sayings",
+      "post_text": "Mens agitat molem.\n\nMind moves matter.\n\n— Virgil, Aeneid 6.727\n\n(Automated post; reviewed before scheduling.)",
+      "scheduled_for": "2026-12-08T21:37:00+00:00",
+      "status": "posted",
+      "created_at": "2026-11-24T22:06:47.361458+00:00",
+      "attempts": 1,
+      "claimed_at": "2026-12-08T21:37:42.499143+00:00",
+      "posted_at": "2026-12-08T21:37:45.250299+00:00",
+      "linkedin_post_id": "urn:li:share:7536182253467410432"
     }
   ],
   "events": [
@@ -9785,6 +9870,14 @@
       "at": "2026-12-08T21:37:42.499198+00:00",
       "level": "info",
       "message": "Claimed a scheduled post.",
+      "details": {
+        "queue_id": "c9741de3-79bb-440e-8519-6e6feacf4f23"
+      }
+    },
+    {
+      "at": "2026-12-08T21:37:45.250387+00:00",
+      "level": "info",
+      "message": "Post published.",
       "details": {
         "queue_id": "c9741de3-79bb-440e-8519-6e6feacf4f23"
       }
