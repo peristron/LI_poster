@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "revision": 194,
+  "revision": 195,
   "settings": {
     "automation_enabled": true,
     "dry_run": false,
@@ -5602,10 +5602,12 @@
       "collection": "latin_sayings",
       "post_text": "Possunt, quia posse videntur.\n\nThey can because they believe they can.\n\n— Virgil, Aeneid 5.231\n\n(Automated post; reviewed before scheduling.)",
       "scheduled_for": "2026-12-14T22:19:00+00:00",
-      "status": "publishing",
+      "status": "posted",
       "created_at": "2026-12-01T00:47:44.816130+00:00",
       "attempts": 1,
-      "claimed_at": "2026-12-14T22:19:06.805485+00:00"
+      "claimed_at": "2026-12-14T22:19:06.805485+00:00",
+      "posted_at": "2026-12-14T22:19:09.377575+00:00",
+      "linkedin_post_id": "urn:li:share:7538366999752597504"
     },
     {
       "id": "450d61c2-c66a-4f85-ba1b-a170fa6262c8",
@@ -5805,6 +5807,46 @@
       "scheduled_for": "2026-12-23T20:48:00+00:00",
       "status": "queued",
       "created_at": "2026-12-09T22:45:36.125429+00:00",
+      "attempts": 0
+    },
+    {
+      "id": "3a013a43-e3a7-41c5-a0b9-49be567bd135",
+      "saying_id": "terence-phormio-454",
+      "saying_snapshot": {
+        "id": "terence-phormio-454",
+        "approved": true,
+        "collection": "latin_sayings",
+        "lead": "",
+        "body": "",
+        "latin": "Quot homines, tot sententiae.",
+        "translation": "So many people, so many opinions.",
+        "attribution": "Terence, Phormio 454",
+        "source_title": "Terence, Phormio 454",
+        "source_url": "",
+        "source_type": "primary text",
+        "tags": "",
+        "verified_at": "",
+        "latin_kind": "original Latin",
+        "primary_theme": "",
+        "source_language": "Latin",
+        "source_period": "antiquity",
+        "source_confidence": "curated; verify edition",
+        "source_text": "",
+        "origin": "bundled curated library",
+        "verification_status": "review source before approval",
+        "note": "",
+        "ai_review": {},
+        "review_status": "unreviewed",
+        "reviewed_at": "",
+        "review_model": "",
+        "duplicate_warning": "",
+        "policy_warning": ""
+      },
+      "collection": "latin_sayings",
+      "post_text": "Quot homines, tot sententiae.\n\nSo many people, so many opinions.\n\n— Terence, Phormio 454\n\n(Automated post; reviewed before scheduling.)",
+      "scheduled_for": "2026-12-29T00:27:00+00:00",
+      "status": "queued",
+      "created_at": "2026-12-14T22:19:09.377700+00:00",
       "attempts": 0
     }
   ],
@@ -8722,6 +8764,49 @@
       "claimed_at": "2026-12-11T22:25:39.481193+00:00",
       "posted_at": "2026-12-11T22:25:42.205001+00:00",
       "linkedin_post_id": "urn:li:share:7537281483598848000"
+    },
+    {
+      "id": "2c00eee5-f5c6-4a1b-ba99-8c9b5c3af43f",
+      "saying_id": "virgil-aeneid-5-231",
+      "saying_snapshot": {
+        "id": "virgil-aeneid-5-231",
+        "approved": true,
+        "collection": "latin_sayings",
+        "lead": "",
+        "body": "",
+        "latin": "Possunt, quia posse videntur.",
+        "translation": "They can because they believe they can.",
+        "attribution": "Virgil, Aeneid 5.231",
+        "source_title": "Virgil, Aeneid 5.231",
+        "source_url": "",
+        "source_type": "primary text",
+        "tags": "",
+        "verified_at": "",
+        "latin_kind": "original Latin",
+        "primary_theme": "",
+        "source_language": "Latin",
+        "source_period": "antiquity",
+        "source_confidence": "curated; verify edition",
+        "source_text": "",
+        "origin": "bundled curated library",
+        "verification_status": "review source before approval",
+        "note": "",
+        "ai_review": {},
+        "review_status": "unreviewed",
+        "reviewed_at": "",
+        "review_model": "",
+        "duplicate_warning": "",
+        "policy_warning": ""
+      },
+      "collection": "latin_sayings",
+      "post_text": "Possunt, quia posse videntur.\n\nThey can because they believe they can.\n\n— Virgil, Aeneid 5.231\n\n(Automated post; reviewed before scheduling.)",
+      "scheduled_for": "2026-12-14T22:19:00+00:00",
+      "status": "posted",
+      "created_at": "2026-12-01T00:47:44.816130+00:00",
+      "attempts": 1,
+      "claimed_at": "2026-12-14T22:19:06.805485+00:00",
+      "posted_at": "2026-12-14T22:19:09.377575+00:00",
+      "linkedin_post_id": "urn:li:share:7538366999752597504"
     }
   ],
   "events": [
@@ -10131,6 +10216,14 @@
       "at": "2026-12-14T22:19:06.805554+00:00",
       "level": "info",
       "message": "Claimed a scheduled post.",
+      "details": {
+        "queue_id": "2c00eee5-f5c6-4a1b-ba99-8c9b5c3af43f"
+      }
+    },
+    {
+      "at": "2026-12-14T22:19:09.377687+00:00",
+      "level": "info",
+      "message": "Post published.",
       "details": {
         "queue_id": "2c00eee5-f5c6-4a1b-ba99-8c9b5c3af43f"
       }
