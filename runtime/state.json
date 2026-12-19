@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "revision": 201,
+  "revision": 202,
   "settings": {
     "automation_enabled": true,
     "dry_run": false,
@@ -5774,9 +5774,10 @@
       "collection": "latin_sayings",
       "post_text": "Brevis esse laboro, obscurus fio.\n\nWhen I strive to be brief, I become obscure.\n\n— Horace, Ars Poetica 25\n\n(Automated post; reviewed before scheduling.)",
       "scheduled_for": "2026-12-19T00:12:00+00:00",
-      "status": "queued",
+      "status": "publishing",
       "created_at": "2026-12-17T22:23:39.456588+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "claimed_at": "2026-12-19T00:12:19.170165+00:00"
     },
     {
       "id": "ddaf2805-32db-4b5b-b85d-928a483ce292",
@@ -10572,6 +10573,14 @@
       "message": "Post published.",
       "details": {
         "queue_id": "bf748efa-26dc-41dd-a656-6bed0bce2640"
+      }
+    },
+    {
+      "at": "2026-12-19T00:12:19.170222+00:00",
+      "level": "info",
+      "message": "Claimed a scheduled post.",
+      "details": {
+        "queue_id": "a81bc2ee-a0f1-4215-b356-c5319ca91175"
       }
     }
   ],
