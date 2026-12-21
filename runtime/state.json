@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "revision": 203,
+  "revision": 204,
   "settings": {
     "automation_enabled": true,
     "dry_run": false,
@@ -5817,9 +5817,10 @@
       "collection": "latin_sayings",
       "post_text": "Sine ira et studio.\n\nWithout anger or partiality.\n\n— Tacitus, Annales 1.1\n\n(Automated post; reviewed before scheduling.)",
       "scheduled_for": "2026-12-21T20:51:00+00:00",
-      "status": "queued",
+      "status": "publishing",
       "created_at": "2026-12-08T00:49:06.789297+00:00",
-      "attempts": 0
+      "attempts": 1,
+      "claimed_at": "2026-12-21T20:51:42.162419+00:00"
     },
     {
       "id": "7a7fd9fe-04ef-4db3-a5de-2e1d7ebda722",
@@ -10634,6 +10635,14 @@
       "message": "Post published.",
       "details": {
         "queue_id": "a81bc2ee-a0f1-4215-b356-c5319ca91175"
+      }
+    },
+    {
+      "at": "2026-12-21T20:51:42.162488+00:00",
+      "level": "info",
+      "message": "Claimed a scheduled post.",
+      "details": {
+        "queue_id": "ddaf2805-32db-4b5b-b85d-928a483ce292"
       }
     }
   ],
