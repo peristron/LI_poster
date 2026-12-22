@@ -1,6 +1,6 @@
 {
   "schema_version": 7,
-  "revision": 206,
+  "revision": 207,
   "settings": {
     "automation_enabled": true,
     "dry_run": false,
@@ -5860,10 +5860,12 @@
       "collection": "history_facts",
       "post_text": "History note: The Rosetta Stone carries one decree in three writing systems.\n\nIts Greek, Demotic, and hieroglyphic texts became central to deciphering Egyptian hieroglyphs.\n\nSource: The British Museum, The Rosetta Stone\n\n(Automated post; reviewed before scheduling.)",
       "scheduled_for": "2026-12-22T22:35:00+00:00",
-      "status": "publishing",
+      "status": "posted",
       "created_at": "2026-12-08T21:37:45.250401+00:00",
       "attempts": 1,
-      "claimed_at": "2026-12-22T22:35:04.709557+00:00"
+      "claimed_at": "2026-12-22T22:35:04.709557+00:00",
+      "posted_at": "2026-12-22T22:35:07.604781+00:00",
+      "linkedin_post_id": "urn:li:share:7541270121126928384"
     },
     {
       "id": "70b31858-40c3-4ca0-8ab5-9f9298a0da96",
@@ -5903,6 +5905,46 @@
       "scheduled_for": "2026-12-23T20:48:00+00:00",
       "status": "queued",
       "created_at": "2026-12-09T22:45:36.125429+00:00",
+      "attempts": 0
+    },
+    {
+      "id": "f6abaf1b-339b-45f8-a295-da37f0e65a0c",
+      "saying_id": "history-standard-time-two-noons",
+      "saying_snapshot": {
+        "id": "history-standard-time-two-noons",
+        "approved": true,
+        "collection": "history_facts",
+        "lead": "When North American railroads adopted standard time in 1883, some communities briefly experienced two versions of noon.",
+        "body": "One was local solar noon; the other was noon under the new railway time zone.",
+        "latin": "",
+        "translation": "",
+        "attribution": "Smithsonian National Museum of American History, Synchronizing Time",
+        "source_title": "Synchronizing Time: Time Zones",
+        "source_url": "https://americanhistory.si.edu/ontime/synchronizing/zones.html",
+        "source_type": "authoritative reference",
+        "tags": "time standardization",
+        "verified_at": "",
+        "latin_kind": "",
+        "primary_theme": "time standardization",
+        "source_language": "English",
+        "source_period": "1883 CE",
+        "source_confidence": "starter record; verify source",
+        "source_text": "",
+        "origin": "bundled starter library",
+        "verification_status": "review source before approval",
+        "note": "Verify the wording and linked source before approval.",
+        "ai_review": {},
+        "review_status": "unreviewed",
+        "reviewed_at": "",
+        "review_model": "",
+        "duplicate_warning": "",
+        "policy_warning": ""
+      },
+      "collection": "history_facts",
+      "post_text": "History note: When North American railroads adopted standard time in 1883, some communities briefly experienced two versions of noon.\n\nOne was local solar noon; the other was noon under the new railway time zone.\n\nSource: Smithsonian National Museum of American History, Synchronizing Time\n\n(Automated post; reviewed before scheduling.)",
+      "scheduled_for": "2026-12-25T00:44:00+00:00",
+      "status": "queued",
+      "created_at": "2026-12-22T22:35:07.604921+00:00",
       "attempts": 0
     },
     {
@@ -6063,6 +6105,46 @@
       "scheduled_for": "2027-01-05T00:28:00+00:00",
       "status": "queued",
       "created_at": "2026-12-21T20:51:44.818932+00:00",
+      "attempts": 0
+    },
+    {
+      "id": "99f0d698-b497-42f3-9a16-ab473634cd9b",
+      "saying_id": "horace-satires-1-1-106",
+      "saying_snapshot": {
+        "id": "horace-satires-1-1-106",
+        "approved": true,
+        "collection": "latin_sayings",
+        "lead": "",
+        "body": "",
+        "latin": "Est modus in rebus.",
+        "translation": "There is a proper measure in things.",
+        "attribution": "Horace, Satires 1.1.106",
+        "source_title": "Horace, Satires 1.1.106",
+        "source_url": "",
+        "source_type": "primary text",
+        "tags": "",
+        "verified_at": "",
+        "latin_kind": "original Latin",
+        "primary_theme": "",
+        "source_language": "Latin",
+        "source_period": "antiquity",
+        "source_confidence": "curated; verify edition",
+        "source_text": "",
+        "origin": "bundled curated library",
+        "verification_status": "review source before approval",
+        "note": "",
+        "ai_review": {},
+        "review_status": "unreviewed",
+        "reviewed_at": "",
+        "review_model": "",
+        "duplicate_warning": "",
+        "policy_warning": ""
+      },
+      "collection": "latin_sayings",
+      "post_text": "Est modus in rebus.\n\nThere is a proper measure in things.\n\n— Horace, Satires 1.1.106\n\n(Automated post; reviewed before scheduling.)",
+      "scheduled_for": "2027-01-05T21:35:00+00:00",
+      "status": "queued",
+      "created_at": "2026-12-22T22:35:07.604921+00:00",
       "attempts": 0
     }
   ],
@@ -9238,6 +9320,49 @@
       "claimed_at": "2026-12-21T20:51:42.162419+00:00",
       "posted_at": "2026-12-21T20:51:44.818778+00:00",
       "linkedin_post_id": "urn:li:share:7540881717356642304"
+    },
+    {
+      "id": "7a7fd9fe-04ef-4db3-a5de-2e1d7ebda722",
+      "saying_id": "history-rosetta-stone",
+      "saying_snapshot": {
+        "id": "history-rosetta-stone",
+        "approved": true,
+        "collection": "history_facts",
+        "lead": "The Rosetta Stone carries one decree in three writing systems.",
+        "body": "Its Greek, Demotic, and hieroglyphic texts became central to deciphering Egyptian hieroglyphs.",
+        "latin": "",
+        "translation": "",
+        "attribution": "The British Museum, The Rosetta Stone",
+        "source_title": "The Rosetta Stone",
+        "source_url": "https://www.britishmuseum.org/collection/object/Y_EA24",
+        "source_type": "authoritative reference",
+        "tags": "writing and language",
+        "verified_at": "",
+        "latin_kind": "",
+        "primary_theme": "writing and language",
+        "source_language": "English",
+        "source_period": "196 BCE",
+        "source_confidence": "starter record; verify source",
+        "source_text": "",
+        "origin": "bundled starter library",
+        "verification_status": "review source before approval",
+        "note": "Verify the wording and linked source before approval.",
+        "ai_review": {},
+        "review_status": "unreviewed",
+        "reviewed_at": "",
+        "review_model": "",
+        "duplicate_warning": "",
+        "policy_warning": ""
+      },
+      "collection": "history_facts",
+      "post_text": "History note: The Rosetta Stone carries one decree in three writing systems.\n\nIts Greek, Demotic, and hieroglyphic texts became central to deciphering Egyptian hieroglyphs.\n\nSource: The British Museum, The Rosetta Stone\n\n(Automated post; reviewed before scheduling.)",
+      "scheduled_for": "2026-12-22T22:35:00+00:00",
+      "status": "posted",
+      "created_at": "2026-12-08T21:37:45.250401+00:00",
+      "attempts": 1,
+      "claimed_at": "2026-12-22T22:35:04.709557+00:00",
+      "posted_at": "2026-12-22T22:35:07.604781+00:00",
+      "linkedin_post_id": "urn:li:share:7541270121126928384"
     }
   ],
   "events": [
@@ -10743,6 +10868,14 @@
       "at": "2026-12-22T22:35:04.709634+00:00",
       "level": "info",
       "message": "Claimed a scheduled post.",
+      "details": {
+        "queue_id": "7a7fd9fe-04ef-4db3-a5de-2e1d7ebda722"
+      }
+    },
+    {
+      "at": "2026-12-22T22:35:07.604903+00:00",
+      "level": "info",
+      "message": "Post published.",
       "details": {
         "queue_id": "7a7fd9fe-04ef-4db3-a5de-2e1d7ebda722"
       }
