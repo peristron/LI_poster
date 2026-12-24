@@ -1,8 +1,8 @@
 {
   "schema_version": 7,
-  "revision": 209,
+  "revision": 210,
   "settings": {
-    "automation_enabled": true,
+    "automation_enabled": false,
     "dry_run": false,
     "posts_per_week_min": 2,
     "posts_per_week_max": 3,
@@ -32,7 +32,7 @@
     }
   },
   "linkedin": {
-    "connected": true,
+    "connected": false,
     "encrypted_access_token": "gAAAAABq3nw0R1oqeQbP1iqXlK__D2T2_JpWhXZnRbWPGKyYBXZh0ZkIT1YX8n5Dlx8foAT1kMmfSqxIVNs2WtcmczaJsiajtx_SbU0lTyKYDFxBGVMT56KDKZ6if472E0IIM0SPudqLj87Wcp47L96jILoGpu5knnofiS3N0lZFLodjid1J68fMuAu_TWeX3eMU3rVJCvMh5ZKp3cRo4mKxTOP3Z3n2acMu0xKo9OwT5Zzac0C4OY8XfhoLc7UQxhB896qNutVPFUNi4TvItcW0rnm_uPctgQlXx12xr1dbDpPaIJ13Doq7eWtPebmNC6PpKOjnzcP0fLBB07tDmUBwWOpeacftG1cTl2A7EUIo7V2jakMyTG6A_5wAJggn4M0XHZJfw8WOCrG2aCSGnQQdBVv7peSx7tPSDhlPAtUvRDcuX0lT5Gk0ggxAo1UqhEazTQ8BGCs_Bbhr5RZXcRcl5KLL9ATOSlKzZRnxkvZqxP6Bpfh-teTFZ1nDzwWFM1OtQ6ZvU_h7lwjyBciaRAZR7V09MEYhxA==",
     "expires_at": "2026-12-24T22:01:23.187789+00:00",
     "person_id": "MzTNsDv_As",
@@ -11021,6 +11021,11 @@
       "details": {
         "queue_id": "70b31858-40c3-4ca0-8ab5-9f9298a0da96"
       }
+    },
+    {
+      "at": "2026-12-24T22:01:25.739879+00:00",
+      "level": "warning",
+      "message": "LinkedIn token expired; automation paused."
     }
   ],
   "ai_candidates": [
